@@ -1,0 +1,247 @@
+/* --- Color Palette (Dark/Epic Theme) --- */
+:root {
+    --color-background-dark: #111; /* Near black background */
+    --color-card-dark: #1e1e1e; /* Dark gray for cards */
+    --color-ancient-accent: #FFD700; /* Gold */
+    --color-beast-accent: #C4004D; /* Deep Crimson/Corrupt */
+    --color-text-light: #F0F0F0;
+    --color-text-dim: #A0A0A0;
+    --color-header-bg: #0A0A0A;
+    --color-nav-bg: #222;
+}
+
+/* --- Base Styling --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background-dark);
+    color: var(--color-text-light);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* --- Header & Title --- */
+.header {
+    background-color: var(--color-header-bg);
+    padding: 2rem 0;
+    text-align: center;
+    border-bottom: 4px solid var(--color-ancient-accent);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+}
+
+.main-title {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--color-ancient-accent);
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 12px rgba(255, 215, 0, 0.6);
+    letter-spacing: 0.1em;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--color-text-dim);
+}
+
+/* --- Navigation Bar --- */
+.nav-bar {
+    background-color: var(--color-nav-bg);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.4);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem 0;
+}
+
+.nav-link {
+    color: var(--color-text-light);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+    font-family: 'Cinzel', serif;
+}
+
+.nav-link:hover {
+    background-color: var(--color-ancient-accent);
+    color: var(--color-background-dark);
+}
+
+/* --- Main Sections --- */
+section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    letter-spacing: 0.1em;
+}
+
+/* Lore Intro */
+.lore-intro-section {
+    text-align: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 2rem;
+}
+
+.intro-text {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.15rem;
+    padding: 0 1rem;
+    color: var(--color-text-dim);
+}
+
+.intro-text strong {
+    color: var(--color-ancient-accent);
+    text-shadow: 0 0 5px rgba(255, 215, 0, 0.3);
+}
+
+/* --- Card Grid Layout (Responsive Alignment) --- */
+.card-grid {
+    display: grid;
+    /* 1 column on small screens, 2 on medium, 3 on large */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* --- Card Styles --- */
+.card {
+    background-color: var(--color-card-dark);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Ensures button aligns at bottom */
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.card-title {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.card-role {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+}
+
+.card-description {
+    font-size: 0.9rem;
+    color: var(--color-text-dim);
+    margin-bottom: 1.5rem;
+    flex-grow: 1; /* Allows description to take available vertical space */
+}
+
+/* --- Ancient Hero Specifics (Gold Theme) --- */
+.ancient-section .section-title {
+    color: var(--color-ancient-accent);
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+.card.ancient {
+    border: 3px solid var(--color-ancient-accent);
+}
+.card.ancient .card-title {
+    color: var(--color-ancient-accent);
+}
+.card.ancient strong {
+    color: var(--color-ancient-accent);
+}
+
+/* --- Beast Cookie Specifics (Corrupt Red Theme) --- */
+.beast-section {
+    padding-top: 4rem;
+}
+.beast-section .section-title {
+    color: var(--color-beast-accent);
+    text-shadow: 0 0 8px rgba(196, 0, 77, 0.7);
+}
+.card.beast {
+    border: 3px solid var(--color-beast-accent);
+}
+.card.beast .card-title {
+    color: var(--color-beast-accent);
+}
+.card.beast strong, .card.beast em {
+    color: var(--color-beast-accent);
+    font-style: normal;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    margin-top: 1rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+    text-transform: uppercase;
+}
+
+/* Ancient Button */
+.btn-ancient {
+    background-color: var(--color-ancient-accent);
+    color: var(--color-background-dark);
+    box-shadow: 0 4px 6px rgba(255, 215, 0, 0.4);
+}
+.btn-ancient:hover {
+    background-color: #FFEB80;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(255, 215, 0, 0.6);
+}
+
+/* Beast Button */
+.btn-beast {
+    background-color: var(--color-beast-accent);
+    color: white;
+    box-shadow: 0 4px 6px rgba(196, 0, 77, 0.4);
+}
+.btn-beast:hover {
+    background-color: #E03374;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(196, 0, 77, 0.6);
+}
+
+/* --- Footer --- */
+.footer {
+    background-color: var(--color-header-bg);
+    padding: 1.5rem 0;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--color-text-dim);
+    border-top: 4px solid var(--color-beast-accent);
+}

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Portfolio | Digital Art, Doodles, & 3D Design</title>
+    <meta name="description" content="Official portfolio showcasing a diverse range of work, including digital paintings, whimsical doodle art, and professional graphic and 3D designs.">
+
+    <link rel="stylesheet" href="colors.css">
+
+</head>
+<body class="antialiased">
+
+    <header class="header">
+        <nav class="container navbar" aria-label="Main Navigation">
+            <a href="#home" class="logo">
+                OSHU ART STUDIO
+            </a>
+
+            <div class="desktop-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#portfolio" class="nav-link">Gallery</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <button id="menu-button" class="mobile-menu-btn" aria-label="Open mobile menu">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="mobile-menu">
+            <a href="#home">Home</a>
+            <a href="#portfolio">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <main class="min-h-screen">
+        <section id="home" class="hero-section">
+            <div class="container">
+                <p class="greeting-message" id="greeting-message">
+                </p>
+                <h1>
+                    My Artworks Portfolio
+                </h1>
+                <p>
+                    A collection of digital illustrations, abstract doodles, and professional design projects.
+                </p>
+                <a href="#portfolio" class="cta-button">
+                    View My Gallery
+                </a>
+            </div>
+        </section>
+
+        <section id="portfolio" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Featured Artworks</h2>
+                <p class="section-subtitle">Explore the different types of my work.</p>
+
+                <div class="filter-buttons">
+                    <button data-category="all" class="filter-btn filter-btn-active">All Art</button>
+                    <button data-category="digital" class="filter-btn filter-btn-default">Digital Art</button>
+                    <button data-category="doodle" class="filter-btn filter-btn-default">Doodle Art</button>
+                    <button data-category="design" class="filter-btn filter-btn-default">Graphic / 3D Design</button>
+                </div>
+
+                <div id="gallery-grid" class="gallery-grid">
+
+                    <div data-category="digital" class="gallery-item">
+                        <img src="mood 1.jpg"
+                             alt="Futuristic character digital illustration"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay">
+                            <h3>Digital Art: Wonderland</h3>
+                        </div>
+                    </div>
+
+                    <div data-category="doodle" class="gallery-item">
+                        <img src="Texturing_PURUGGANAN.jpg"
+                             alt="Complex abstract ink doodle with hidden faces"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay" style="background-color: rgba(249, 115, 22, 0.8);">
+                            <h3>Random Doodles</h3>
+                        </div>
+                    </div>
+
+                    <div data-category="design" class="gallery-item">
+                        <img src="environment.PNG"
+                             alt="Low-poly 3D render of a futuristic room"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay" style="background-color: rgba(16, 185, 129, 0.8);">
+                            <h3>3D and Graphics: Scenery</h3>
+                        </div>
+                    </div>
+
+                    <div data-category="digital" class="gallery-item">
+                        <img src="character concept .jpg"
+                             alt="Digital character portrait"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay">
+                            <h3>Digital Art: Character Portrait</h3>
+                        </div>
+                    </div>
+
+                    <div data-category="doodle" class="gallery-item">
+                        <img src="character pose.jpg"
+                             alt="Abstract monster line art doodle"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay" style="background-color: rgba(249, 115, 22, 0.8);">
+                            <h3>Doodle: More Doodles</h3>
+                        </div>
+                    </div>
+
+                    <div data-category="design" class="gallery-item">
+                        <img src="Morosis 2.0.png"
+                             alt="Professional logo design concept"
+                             class="w-full h-auto object-cover"
+                             loading="lazy" width="600" height="450">
+                        <div class="overlay" style="background-color: rgba(16, 185, 129, 0.8);">
+                            <h3>Design: Modelling</h3>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Commission or Collaboration</h2>
+                <p class="section-subtitle">I'm open to new projects. Send me details about your idea!</p>
+
+                <div class="form-card">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" name="email" required class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Project Details</label>
+                            <textarea id="message" name="message" rows="4" required class="form-textarea"></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            Request Quote / Send Inquiry
+                        </button>
+                    </form>
+                    <div id="form-message" class="form-message hidden"></div>
+                </div>
+                <section id="contact" class="contact-section">
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> OSHU ART STUDIO. All rights reserved.</p>
+            <div class="footer-links" style="margin-top: 0.5rem; display: flex; justify-content: center; gap: 1rem;">
+                <a href="#">Instagram</a>
+                <a href="#">ArtStation</a>
+                <a href="#">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
